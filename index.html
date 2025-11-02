@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meus Links Úteis</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body.dark {
+            background-color: #111827;
+            color: #e5e7eb;
+        }
+    </style>
+</head>
+
+<body class="bg-white p-8">
+    <div class="max-w-4xl mx-auto">
+        <header class="relative text-center m-12">
+            <h1 class="text-4xl font-bold text-gray-900 dark:text-white">Meus Links Uteis</h1>
+            <p class="text-lg text-gray-500 dark:text-gray-400 mt-2">Portal de acesso rápido para o dia a dia</p>
+            <div class="absolute top-0 right-0">
+                <button id="theme-toggle-button"
+                    class="p-2 rounded-full text-gray-500 dark:text-gray-400 hover:bg-gray-200 dark:hover:bg-gray-700">
+                    <svg id="moon-icon" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z">
+                        </path>
+                    </svg>
+                    <svg id="sun-icon" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z">
+                        </path>
+                    </svg>
+                </button>
+            </div>
+        </header>
+
+        <div class="flex justify-end mb-8">
+            <div class="relative w-full md:w-1/2 lg:w-1/3">
+                <div class="absolute inset-y-0 left-0 flex items-center pl-3 pointer-events-none">
+                    <svg class="w-5 h-5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+                    </svg>
+                </div>
+                <input type="text" id="barra-de-busca"
+                    class="w-full p-3 pl-10 border border-gray-300 rounded-lg bg-gray-100 dark:bg-gray-800 dark:border-gray-600 focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all"
+                    placeholder="Filtrar links...">
+            </div>
+        </div>
+
+        <main>
+            <section class="mb-10">
+                <h2
+                    class="text-2xl font-semibold border-b-2 border-gray-300 dark:border-gray-600 pb-2 mb-4 text-gray-900 dark:text-white">
+                    Ferramentas de Trabalho</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+
+                    <a href="https://lookerstudio.google.com/reporting/960b7ffe-db3b-4a24-bba8-863a00f1a127/page/p_jfqdbkddxc"
+                        target="_blank"
+                        class="block bg-gray-100 dark:bg-gray-800 p-4 rounded-lg hover:bg-gray-200 dark:hover:bg-gray-700 transition-all duration-500 ease-out transform opacity-0 translate-y-4 hover:scale-105 hover:shadow-xl link-card">
+                        <h3 class="font-bold text-lg text-gray-900 dark:text-white">Acesso administrador local</h3>
+                        <p class="text-gray-500 dark:text-gray-400">Dashboard para saber quem podemos elevar o perfil
+                        </p>
+                    </a>
+
+                    <a href="https://lookerstudio.google.com/u/0/reporting/d9adbe7b-1ec3-4ab0-a431-923a42b7c477/page/p_kcdew5d1ud"
+                        target="_blank"
+                        class="block bg-gray-100 dark:bg-gray-800 p-4 rounded-lg hover:bg-gray-200 dark:hover:bg-gray-700 transition-all duration-500 ease-out transform opacity-0 translate-y-4 hover:scale-105 hover:shadow-xl link-card">
+                        <h3 class="font-bold text-lg text-gray-900 dark:text-white">Instalação Office</h3>
+                        <p class="text-gray-500 dark:text-gray-400">Funcionários permitidos para instalação.</p>
+                        <p class="text-xs text-gray-400 dark:text-gray-500 mt-2">Licença: 2x97d-9ndpp-7jxfy-872y9-gjdbg
+                        </p>
+                    </a>
+
+                    <a href="https://docs.google.com/spreadsheets/d/1uGVK-YFML9SWtg-RI7p819fNyJzqVVmL/edit?gid=1064774424#gid=1064774424"
+                        target="_blank"
+                        class="block bg-gray-100 dark:bg-gray-800 p-4 rounded-lg hover:bg-gray-200 dark:hover:bg-gray-700 transition-all duration-500 ease-out transform opacity-0 translate-y-4 hover:scale-105 hover:shadow-xl link-card">
+                        <h3 class="font-bold text-lg text-gray-900 dark:text-white">Hierarquia atualizada</h3>
+                        <p class="text-gray-500 dark:text-gray-400">Buscar informações de colaboradores</p>
+                    </a>
+
+                    <a href="https://docs.google.com/document/d/18N3VnWHSKRj7N1i2dTTYPzUVbFXWJpsO/edit" target="_blank"
+                        class="block bg-gray-100 dark:bg-gray-800 p-4 rounded-lg hover:bg-gray-200 dark:hover:bg-gray-700 transition-all duration-500 ease-out transform opacity-0 translate-y-4 hover:scale-105 hover:shadow-xl link-card">
+                        <h3 class="font-bold text-lg text-gray-900 dark:text-white">Termo de Desligamento</h3>
+                        <p class="text-gray-500 dark:text-gray-400">Termo atualizado 2025</p>
+                    </a>
+
+                    <a href="https://totvsgestao.zendesk.com/agent/home/tickets?sort=newest" target="_blank"
+                        class="block bg-gray-100 dark:bg-gray-800 p-4 rounded-lg hover:bg-gray-200 dark:hover:bg-gray-700 transition-all duration-500 ease-out transform opacity-0 translate-y-4 hover:scale-105 hover:shadow-xl link-card">
+                        <h3 class="font-bold text-lg text-gray-900 dark:text-white">Zendesk</h3>
+                        <p class="text-gray-500 dark:text-gray-400">Caminho para acessar o Zendesk</p>
+                    </a>
+
+                    <a href="https://seg-mcafee-epo:8443/core/orionSplashScreen.do" target="_blank"
+                        class="block bg-gray-100 dark:bg-gray-800 p-4 rounded-lg hover:bg-gray-200 dark:hover:bg-gray-700 transition-all duration-500 ease-out transform opacity-0 translate-y-4 hover:scale-105 hover:shadow-xl link-card">
+                        <h3 class="font-bold text-lg text-gray-900 dark:text-white">Trellix</h3>
+                        <p class="text-gray-500 dark:text-gray-400">Console de administrador</p>
+                    </a>
+                </div>
+            </section>
+
+            <section class="mb-10">
+                <h2
+                    class="text-2xl font-semibold border-b-2 border-gray-300 dark:border-gray-600 pb-2 mb-4 text-gray-900 dark:text-white">
+                    Estudos e Referências</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+
+                    <a href="https://novoportal.cruzeirodosul.edu.br/gfa/home" target="_blank"
+                        class="block bg-gray-100 dark:bg-gray-800 p-4 rounded-lg hover:bg-gray-200 dark:hover:bg-gray-700 transition-all duration-500 ease-out transform opacity-0 translate-y-4 hover:scale-105 hover:shadow-xl link-card">
+                        <h3 class="font-bold text-lg text-gray-900 dark:text-white">UNICSUL</h3>
+                        <p class="text-gray-500 dark:text-gray-400">Acesso a central do aluno</p>
+                    </a>
+
+                </div>
+            </section>
+
+            <section class="mb-10">
+                <h2
+                    class="text-2xl font-semibold border-b-2 border-gray-300 dark:border-gray-600 pb-2 mb-4 text-gray-900 dark:text-white">
+                    Bloco de Anotações Rápidas
+                </h2>
+                <textarea id="bloco-de-notas"
+                    class="w-full h-40 p-3 border border-gray-300 rounded-lg bg-gray-100 dark:bg-gray-800 dark:border-gray-600 focus:outline-none focus:ring-2 focus:ring-blue-500"
+                    placeholder="Digite suas anotações aqui..."></textarea>
+            </section>
+        </main>
+
+        <footer class="text-center mt-16 pt-6 border-t border-gray-300 dark:border-gray-700">
+            <p class="text-sm text-gray-400 dark:text-gray-500">
+                Desenvolvido por Kaique Mota em 07/10/2025.
+            </p>
+        </footer>
+    </div>
+
+    <script>
+        const themeToggleButton = document.getElementById('theme-toggle-button');
+        const moonIcon = document.getElementById('moon-icon');
+        const sunIcon = document.getElementById('sun-icon');
+        const blocoDeNotas = document.getElementById('bloco-de-notas');
+        const barraDeBusca = document.getElementById('barra-de-busca');
+        const todosOsLinks = document.querySelectorAll('.link-card');
+
+        const anotacaoSalva = localStorage.getItem('anotacaoSalva');
+        if (anotacaoSalva) {
+            blocoDeNotas.value = anotacaoSalva;
+        }
+
+        const savedTheme = localStorage.getItem('theme') || 'light';
+        applyTheme(savedTheme);
+
+        themeToggleButton.addEventListener('click', toggleTheme);
+        blocoDeNotas.addEventListener('keyup', salvarAnotacao);
+        barraDeBusca.addEventListener('keyup', filtrarLinks);
+
+        document.addEventListener('DOMContentLoaded', () => {
+            setTimeout(() => {
+                todosOsLinks.forEach((link, index) => {
+                    setTimeout(() => {
+                        link.classList.remove('opacity-0', 'translate-y-4');
+                    }, index * 75);
+                });
+            }, 100);
+        });
+
+        function applyTheme(theme) {
+            if (theme === 'dark') {
+                document.body.classList.add('dark');
+                moonIcon.classList.add('hidden');
+                sunIcon.classList.remove('hidden');
+            } else {
+                document.body.classList.remove('dark');
+                moonIcon.classList.remove('hidden');
+                sunIcon.classList.add('hidden');
+            }
+        }
+
+        function toggleTheme() {
+            const isDarkMode = document.body.classList.contains('dark');
+            if (isDarkMode) {
+                localStorage.setItem('theme', 'light');
+                applyTheme('light');
+            } else {
+                localStorage.setItem('theme', 'dark');
+                applyTheme('dark');
+            }
+        }
+
+        function salvarAnotacao() {
+            localStorage.setItem('anotacaoSalva', blocoDeNotas.value);
+        }
+
+        function filtrarLinks() {
+            const termoDeBusca = barraDeBusca.value.toLowerCase();
+            todosOsLinks.forEach(link => {
+                const textoDoLink = link.textContent.toLowerCase();
+                if (textoDoLink.includes(termoDeBusca)) {
+                    link.classList.remove('hidden');
+                } else {
+                    link.classList.add('hidden');
+                }
+            });
+        }
+    </script>
+</body>
+
+</html>
